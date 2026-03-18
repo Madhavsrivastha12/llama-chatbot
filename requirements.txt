@@ -2,3 +2,4 @@ transformers
 qdrant-client
 numpy
 pandas
+streamlit
